@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      description="Encuentra las mejores ofertas de trabajo para desarrolladores en un solo lugar."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./script.js"></script>
+    <title>Dev Jobs - Inicio</title>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="icon icon-tabler icons-tabler-outline icon-tabler-code"
+        >
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path d="M7 8l-4 4l4 4" />
+          <path d="M17 8l4 4l-4 4" />
+          <path d="M14 4l-4 16" />
+        </svg>
+        Dev Jobs
+      </h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="empleos.html" class="active">Empleos</a>
+        <a href="#">Empresas</a>
+        <a href="#">Salarios</a>
+      </nav>
+      <!-- <div class="">
+        <form role="search" action="">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-search"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+            <path d="M21 21l-6 -6" />
+          </svg>
+          <input
+            type="text"
+            placeholder="Buscar empleos por titulo, habilidad o Empresas..."
+          />
+        </form>
+      </div> -->
+      <div class="header-search-bar">
+        <form role="search" action="">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-search"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+            <path d="M21 21l-6 -6" />
+          </svg>
+          <input
+            type="text"
+            placeholder="Buscar empleos por titulo, habilidad o Empresas..."
+          />
+        </form>
+        <a href="#" class="header-uploadcv">Subir CV</a>
+        <a href="#">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-user-circle"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+            <path d="M12 10m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+            <path
+              d="M6.168 18.849a4 4 0 0 1 3.832 -2.849h4a4 4 0 0 1 3.834 2.855"
+            />
+          </svg>
+        </a>
+      </div>
+      <div>
+        <devjobs-avatar service="google" username="google.com" size="32">
+        </devjobs-avatar>
+
+        <devjobs-avatar service="google" username="netflix.com" size="32">
+        </devjobs-avatar>
+
+        <devjobs-avatar service="google" username="vercel.com" size="32">
+        </devjobs-avatar>
+      </div>
+    </header>
+    <main>
+      <header class="detail-headersection">
+        <div class="breadcrumbs">
+          <a href="empleos.html">Empleos</a> &gt;
+          <span>Ingeniero de Software Senior</span>
+        </div>
+      </header>
+      <section class="detail-section">
+        <header>
+          <div>
+            <h1>Ingeniero de Software Senior</h1>
+            <p>Tech Solutions Inc. - Remoto</p>
+          </div>
+          <div class="">
+            <button id="boton-importante" class="button-apply-job">
+              Aplicar ahora
+            </button>
+          </div>
+        </header>
+
+        <div class="job-card">
+          <div class="job-info"></div>
+        </div>
+        <!-- Detalles del empleo -->
+        <div>
+          <h2>Descripción del puesto</h2>
+          <p>
+            Tech Solutions Inc. está buscando un Ingeniero de Software Senior
+            altamente motivado y experimentado para unirse a nuestro equipo
+            remoto. El candidato ideal tendrá una sólida formación en desarrollo
+            de software, con experiencia en el diseño, desarrollo e
+            implementación de soluciones de software escalables y de alto
+            rendimiento. Como Ingeniero de Software Senior, usted será
+            responsable de liderar proyectos de desarrollo, mentorizar a
+            ingenieros junior y colaborar con equipos multifuncionales para
+            entregar productos de software de alta calidad.
+          </p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+            Responsabilidades
+          </h2>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Diseñar, desarrollar y mantener aplicaciones web utilizando
+                tecnologías modernas.</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Colaborar con equipos de producto y diseño para definir y
+                entregar nuevas características.</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Escribir código limpio, eficiente y bien documentado.</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Realizar revisiones de código y proporcionar retroalimentación
+                constructiva a los miembros del equipo.</span
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+            Requisitos
+          </h2>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Licenciatura en Informática o campo relacionado.</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Mínimo de 5 años de experiencia en desarrollo de
+                software.</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Experiencia con frameworks de JavaScript (por ejemplo, React,
+                Angular, Vue.js).</span
+              >
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-1">
+                check_circle
+              </span>
+              <span class="text-base text-gray-700 dark:text-gray-300"
+                >Familiaridad con metodologías ágiles y herramientas de control
+                de versiones (por ejemplo, Git).</span
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+            Acerca de la empresa
+          </h2>
+          <p class="text-base leading-relaxed text-gray-700 dark:text-gray-300">
+            Tech Solutions Inc. es una empresa de tecnología innovadora que se
+            centra en la creación de soluciones de software de vanguardia para
+            diversas industrias. Estamos comprometidos con el fomento de un
+            entorno de trabajo colaborativo e inclusivo donde cada empleado
+            pueda prosperar y crecer profesionalmente. Ofrecemos salarios
+            competitivos, beneficios integrales y oportunidades de desarrollo
+            profesional continuo.
+          </p>
+        </div>
+        <div class="job-action">
+          <button id="boton-importante" class="button-apply-job">
+            Aplicar ahora
+          </button>
+        </div>
+        <!-- Detalles del empleo -->
+      </section>
+    </main>
+    <footer>
+      <small>&copy; 2025 DevJobs. Todos los derechos reservados.</small>
+    </footer>
+  </body>
+</html>
